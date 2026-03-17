@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Yonis Center - مركز يونس</title>
+    <!-- ربط ملف CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- ربط مكتبة الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- زر العودة للرئيسية (يظهر في صفحة الأقسام فقط) -->
+    <div class="back-to-home" id="backToHomeBtn" onclick="goToHome()">
+        <i class="fas fa-arrow-right"></i> الرئيسية
+    </div>
+
+    <!-- الصفحة الرئيسية -->
+    <div class="home" id="home">
+        <img src="img/yc1.jpg" alt="Yonis Center" class="home-image">
+        <div class="overlay"></div>
+        
+        <div class="content">
+            <!-- اسم المركز - زر دخول للأقسام -->
+            <div class="center-name" onclick="enterSite()">
+                <h1>YONIS<br><span>CENTER</span></h1>
+            </div>
+
+            <!-- أيقونات التواصل (3 أيقونات) -->
+            <div class="social-icons">
+                <a href="https://wa.me/964780332867" target="_blank" class="social-icon whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://instagram.com/yonis_center" target="_blank" class="social-icon instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <!-- أيقونة الموقع (خرائط) -->
+                <a href="https://www.google.com/maps?q=33.99828,44.22599" target="_blank" class="social-icon map">
+                    <i class="fas fa-map-marker-alt"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- المحتوى الرئيسي (الأقسام والمنتجات) -->
+    <div class="main-content" id="mainContent">
+
+        <!-- الأقسام -->
+        <div id="categoriesView">
+            <h2 class="section-title">اختر قسمك المفضل</h2>
+            <div class="categories-grid">
+                <div class="category-card" onclick="showCategory('phones')">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>هواتف</h3>
+                </div>
+                <div class="category-card" onclick="showCategory('laptops')">
+                    <i class="fas fa-laptop"></i>
+                    <h3>لابتوبات</h3>
+                </div>
+                <div class="category-card" onclick="showCategory('ipads')">
+                    <i class="fas fa-tablet-alt"></i>
+                    <h3>الايبادات</h3>
+                </div>
+                <div class="category-card" onclick="showCategory('accessories')">
+                    <i class="fa-brands fa-shopify"></i>
+                    <h3>الملحقات</h3>
+                </div>
+                <div class="category-card" onclick="showCategory('gifts')">
+                    <i class="fas fa-gift"></i>
+                    <h3>الانتيكات</h3>
+                </div>
+                <div class="category-card" onclick="showCategory('spa')">
+                   <i class="fa-solid fa-spa"></i>
+                    <h3>العناية</h3>
+                </div>
+                <div class="category-card" onclick="showCategory('headphones')">
+                   <i class="fas fa-headphones"></i>
+                    <h3>السماعات</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- المنتجات -->
+        <div id="productsView" style="display: none;">
+            <div class="products-header">
+                <div class="back-btn" onclick="backToCategories()">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <h2 id="categoryTitle"></h2>
+            </div>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+
+        <!-- معلومات المركز -->
+        <div class="info-section">
+            <div class="info-grid">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>العنوان</h4>
+                    <p>الضلوعية - الجبور - جسر الخشب</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <h4>رقم الهاتف</h4>
+                    <p>07830332867</p>
+                </div>
+                <div class="info-item"><i class="fas fa-credit-card"></i>
+                    <h4>الدفع</h4>
+                    <p>تقسيط عبر مصرف الرافدين</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-exchange-alt"></i>
+                    <h4>استبدال واسترجاع</h4>
+                    <p>متوفر</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-truck"></i>
+                    <h4>التوصيل</h4>
+                    <p>متوفر لجميع المناطق</p>
+                </div>
+            </div>
+            
+            <!-- الخريطة -->
+            <div class="map-container" onclick="window.open('https://www.google.com/maps?q=33.99828,44.22599', '_blank')">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt" style="font-size: 2rem;"></i>
+                    اضغط لفتح الخريطة
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2026 Dev.Batwl.w.k - مركز يونس
+        </div>
+    </div>
+
+    <!-- ربط ملف JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
